@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Examify - Quiz System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <div class="quiz-header">
+      <h1>Examify</h1>
+      <div class="progress">
+        Question <span id="current-question">1</span> of 10
+      </div>
+    </div>
+
+    <div class="question-box">
+      <h2 id="question-text">
+        What is the capital of France?
+      </h2>
+
+      <div class="options">
+
+        <label class="option">
+          <input type="radio" name="answer">
+          <span>Berlin</span>
+        </label>
+
+        <label class="option">
+          <input type="radio" name="answer">
+          <span>Madrid</span>
+        </label>
+
+        <label class="option">
+          <input type="radio" name="answer">
+          <span>Paris</span>
+        </label>
+
+        <label class="option">
+          <input type="radio" name="answer">
+          <span>Rome</span>
+        </label>
+
+      </div>
+    </div>
+
+    <div class="navigation-buttons">
+      <button id="prev-btn" class="secondary-btn">Previous</button>
+      <button id="next-btn" class="primary-btn">Next</button>
+    </div>
+
+    <div class="submit-section">
+      <button id="submit-btn" class="submit-btn">Submit Exam</button>
+    </div>
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
